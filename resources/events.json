@@ -1,0 +1,9 @@
+{
+  "forestFire": {
+    "chance": 0.001,
+    "spreadChance": 0.04,
+    "burnDuration": 3,
+    "recoverDuration": 10,
+    "damagePerTurn": 1
+  }
+}

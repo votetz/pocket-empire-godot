@@ -1,0 +1,49 @@
+[
+  {
+    "id": "MILITARY_TRAINING",
+    "name": "Military Training",
+    "description": "Drills and discipline forge raw recruits into soldiers. Unlocks heavier infantry, archers, guardians, and the barracks to train them.",
+    "cost": 20,
+    "prerequisites": [],
+    "unlocks": ["ARCHER", "HEAVY", "GUARDIAN", "BARRACKS"],
+    "category": "MILITARY"
+  },
+  {
+    "id": "SIEGE_ENGINEERING",
+    "name": "Siege Engineering",
+    "description": "Walls that cannot be breached by sword must be broken by stone. Unlocks the catapult, the great equalizer against fortifications.",
+    "cost": 15,
+    "prerequisites": ["MILITARY_TRAINING"],
+    "unlocks": ["CATAPULT"],
+    "category": "MILITARY"
+  },
+  {
+    "id": "ARCANE_STUDIES",
+    "name": "Arcane Studies",
+    "description": "The first steps into forbidden knowledge. Scholars learn to bend the elements to their will, unlocking the mage as a weapon of war.",
+    "cost": 30,
+    "prerequisites": [],
+    "unlocks": ["MAGE"],
+    "category": "ARCANE"
+  },
+  {
+    "id": "ELEMENTAL_MASTERY",
+    "name": "Elemental Mastery",
+    "description": "When the elements answer to your hand, no armor provides shelter. Mages gain power and a sharper edge to their spells.",
+    "cost": 35,
+    "prerequisites": ["ARCANE_STUDIES"],
+    "unlocks": [],
+    "category": "ARCANE",
+    "mageAtkBonus": 1,
+    "mageEffectChanceBonus": 0.2
+  },
+  {
+    "id": "CAVALRY",
+    "name": "Cavalry",
+    "description": "The art of mounted warfare. Unlocks the Knight — a devastating charge unit that deals bonus damage after moving.",
+    "cost": 25,
+    "prerequisites": ["MILITARY_TRAINING"],
+    "unlocks": ["KNIGHT"],
+    "category": "MILITARY"
+  }
+]
