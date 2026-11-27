@@ -22,4 +22,8 @@
     <ProjectReference Include="..\..\src\PocketEmpire.Core\PocketEmpire.Core.csproj" />
   </ItemGroup>
 
+  <ItemGroup>
+    <Content Include="..\..\resources\*.json" Link="resources\%(Filename)%(Extension)" CopyToOutputDirectory="PreserveNewest" />
+  </ItemGroup>
+
 </Project>
