@@ -2,6 +2,11 @@
   <Folder Name="/src/">
     <Project Path="src/PocketEmpire.Core/PocketEmpire.Core.csproj" />
   </Folder>
+  <Folder Name="/src/pocket-empire/">
+    <Project Path="src/pocket-empire/Pocket Empire.csproj">
+      <BuildType Project="Debug" />
+    </Project>
+  </Folder>
   <Folder Name="/tests/">
     <Project Path="tests/PocketEmpire.Tests/PocketEmpire.Tests.csproj" />
   </Folder>
